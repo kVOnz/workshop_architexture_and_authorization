@@ -7,7 +7,7 @@ class User(Base):
     id = Column(Integer, primary_key=True)
     username = Column(String(64), unique=True, nullable=False)
     full_name = Column(String(128), nullable=True)
-    hashed_password = Column(String(255), nullable=True)
+    hashed_password = Column(String(255), nullable=False)
     is_activate = Column(Boolean, default=True, nullable=False)
 
 class UserBase(BaseModel):
